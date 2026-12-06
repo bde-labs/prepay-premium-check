@@ -1,0 +1,7 @@
+{
+ "convention": "freddie_note_2011",
+ "loan": {"note_date": "2021-08-01", "maturity_date": "2036-08-01", "fixed_rate_pct": "6.00", "term_years": 10, "ym_end_date": "2031-07-31"},
+ "prepayment": {"date": "2026-06-15", "principal": "10000000", "kind": "voluntary", "on_installment_date": false},
+ "curve_fixture": {"source": "treasury_daily", "by_date": {"2026-05-08": {"12": "3.50", "60": "4.00", "84": "4.20", "120": "4.30"}, "2026-06-08": {"12": "3.50", "60": "4.00", "84": "4.20", "120": "4.30"}}, "holidays": ["2026-05-25", "2026-06-19"]},
+ "stated": {"phase": "ym", "yield_rate": "4.02", "n": 62, "pv_factor": "55.104377", "premium": "899954.39", "verdict": true}
+}
